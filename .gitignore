@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+env/
+
+# Don't ignore models — they must be committed
+# models/*.pkl   <- intentionally NOT ignored
+
+*.log
+.DS_Store

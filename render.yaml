@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: factorypulse-backend
+    runtime: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: RENDER_PYTHON_VERSION
+        value: "3.11.9"
